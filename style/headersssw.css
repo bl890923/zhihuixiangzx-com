@@ -1,0 +1,155 @@
+.global-head {
+  background-color: #fff;
+  height: 1.69rem;
+  /*margin-top: 0.8rem;*/
+  padding: 0.12rem 0 0 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+.global-head .head-top {
+  display: flex;
+  /*width: 100%;*/
+  height: 0.93rem;
+  padding-left: 3.6rem;
+  padding-bottom: 0.12rem;
+}
+.global-head .head-top .left {
+  display: flex;
+  align-items: center;
+  height: 0.93rem;
+  justify-content: space-between;
+  margin-right: 0.9rem;
+}
+.global-head .head-top .left .logo h3 a {
+  display: flex;
+}
+.global-head .head-top .left .logo h3 a img {
+  width: 2.1rem;
+  height: 0.93rem;
+}
+.global-head .head-top .left .selects {
+  display: flex;
+  align-items: center;
+  margin-left: 0.15rem;
+  margin-right: 0.21rem;
+}
+.global-head .head-top .left .selects select {
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+.global-head .head-top .left .inputs {
+  display: flex;
+  width: 4.64rem;
+  height: 0.4rem;
+  align-items: center;
+  margin-left: 0.4rem;
+}
+.global-head .head-top .left .inputs input {
+  flex: 1;
+  height: 100%;
+  padding: 0 0 0 0.2rem;
+  border: 1px solid #cccc;
+  outline: none;
+  border-radius: 5px 0 0 5px;
+  box-sizing: border-box;
+}
+.global-head .head-top .left .inputs button {
+  width: 0.64rem;
+  height: 0.4rem;
+  background-color: #c98f42;
+  background-image: url("../img/serch.png");
+  background-repeat: no-repeat;
+  background-size: 0.25rem;
+  background-position: 50% 50%;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.global-head .head-top .right {
+  display: flex;
+  align-items: center;
+}
+.global-head .head-top .right .right-icon {
+  width: 0.25rem;
+  height: 0.25rem;
+  background-image: url("../img/phone.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-right: 0.08rem;
+}
+.global-head .head-top .right .right-phone {
+  width: 2.5rem;
+  height: 0.22rem;
+  color: #004498;
+  font-size: 20px;
+  /*font-weight: bold;*/
+  /*margin-top: 0.1rem;*/
+}
+.global-head .head-bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  flex: 1;
+  padding-right: 3.8rem;
+  padding-left: 3.6rem;
+  background-color: #c98f42;
+}
+.global-head .head-bottom .select {
+  display: flex;
+  justify-content: space-between;
+  height: 100%; 
+  align-items: center;
+}
+.global-head .head-bottom .select li {
+  display: flex;
+  padding: 0 0.1rem; 
+  height: 100%; 
+  align-items: center;
+}
+/*.global-head .head-bottom .select li:hover a {
+  color: #0274CC;
+}
+.global-head .head-bottom .select li.active a {
+  color: #0274CC;
+}*/
+.global-head .head-bottom .select li a {
+  font-size: 0.18rem;
+  color: #fff;
+}
+.global-head .head-bottom .select li:hover {background-color: #004498;}
+.right-wechat {
+  position: relative;
+}
+.right-wechat>img {
+  display: block;
+  width: 39px;
+  height: 39px;
+}
+.right-wechat ul {
+  display: none; 
+  overflow: hidden;
+  position: absolute;
+  top:42px;
+  left: -100px;
+  z-index: 10;
+  background-color: #fff;
+  border: 1px solid #e5e5e5;
+  width: 242px;
+  padding: 10px;
+}
+.right-wechat ul li {
+  float: left;
+  /*margin: 10px;*/
+  color: #303030;
+  font-size: 14px;
+  text-align: center;
+}
+.right-wechat ul li img {
+  display: block;
+  width: 120px;
+  height: 120px;
+}
+.right-wechat:hover ul {display: block;}
+.main .content .content-bottom .left .left-caption {color:#004498 !important;}

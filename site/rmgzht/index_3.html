@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="/style/global.css">
+    <link rel="stylesheet" href="/style/list.css">
+    <link rel="stylesheet" href="/style/newslist.css">
+    <title>热门关注话题-成都智慧象国际教育</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+     <script type="text/javascript" src="/mobile/js/pagemode.js"></script>
+    <style>
+    html,body{
+        width: 100%;
+        height: 100%
+    }
+      .gh {
+        display: none;
+      }
+      .gh-box{
+        width: 9.31rem;
+        height: 6rem;
+        background:url('/img/gh.jpg') no-repeat;
+        background-size: 9.31rem 6rem;
+        position: relative;
+      }
+      .gh-box .gh-main{
+        width: 2.46rem;
+        height: 3.76rem;
+        background-color: #fff;
+        border-radius: 0.1rem;
+        position: absolute;
+        right: 0.62rem;
+        top: 1.23rem;
+      }
+      .gh-box .gh-main .gh-header{
+        width: 100%;
+        height: 0.84rem;
+        background-color: #c99043;
+        text-align: center;
+        border-radius:0.1rem 0.1rem 0 0;
+      }
+      .gh-box .gh-main .gh-header .gh-header-p1{
+        color: #fff;
+        font-size: 0.4rem;
+        line-height: 0.6rem
+      }
+      .gh-box .gh-main .gh-header .gh-header-p2{
+        color: #fff;
+        font-size: 0.17rem;
+      }
+      .gh-box .gh-main .gh-form{
+        width: 100%;
+        height: 2.92rem;
+        padding:0.23rem 0.31rem;
+        box-sizing: border-box;
+      }
+      .gh-box .gh-main .gh-form input{
+        height: 0.36rem;
+        border:1px solid #bfbfbf;
+        border-radius: 0.1rem;
+        width: 100%;
+        text-align: center;
+        line-height: 0.36rem;
+        color: #bfbfbf;
+        margin:0.05rem 0;
+        box-sizing: border-box;
+      }
+      .gh-box .gh-main .gh-form input[type=submit] {
+        color: #fff;
+        background-color: #c99043;
+        border:1px solid #c99043;
+        cursor: pointer;
+      }
+      .gh-down{
+        padding: 0 0.25rem;
+        background-color: #fff;
+      }
+
+      .gh-down ul{
+        border-bottom: 2px solid #e4e4e4;
+        background-color: #fff
+      }
+      .gh-down ul::after{
+        content: '';
+        height: 0;
+        line-height: 0;
+        display: block;
+        visibility: hidden;
+        clear:both;
+      }
+      .gh-down ul li {
+        width: 33%;
+        height: 0.4rem;
+        float: left;
+        line-height: 0.4rem;
+        font-size: 0.2rem;
+        color: #000;
+        box-sizing: border-box;
+        text-align: center;
+      }
+      .gh-down ul li a{
+        font-size: 0.2rem;
+        color: #c99043;
+        margin-left: 0.15rem;
+      }
+      .gh-down h3 {
+        text-align: center;
+        color: #c99043;
+        font-size: 0.3rem;
+        height: 0.5rem;
+        line-height: 0.5rem;
+      }
+      .moFa{
+        display: none;
+      }
+      .motai{
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.8);
+        position: fixed;
+        left: 0;
+        top: 0;
+      }
+      .moFa .gh-main{
+        width: 5.46rem;
+        height: 5.76rem;
+        background-color: #fff;
+        border-radius: 0.1rem;
+        position: fixed;
+        top: 20%;
+        left: 35%; 
+      }
+      .moFa .gh-main .gh-header{
+        width: 100%;
+        height: 0.84rem;
+        background-color: #c99043;
+        text-align: center;
+        border-radius:0.1rem 0.1rem 0 0;
+      }
+      .moFa .gh-main .gh-header .gh-header-p1{
+        color: #fff;
+        font-size: 0.4rem;
+        line-height: 0.6rem
+      }
+      .moFa .gh-main .gh-header .gh-header-p2{
+        color: #fff;
+        font-size: 0.17rem;
+      }
+      .moFa .gh-main .gh-form{
+        width: 100%;
+        height: 2.92rem;
+        padding:0.23rem 0.31rem;
+        box-sizing: border-box;
+      }
+      .moFa .gh-main .gh-form input{
+        height: 0.6rem;
+        border:1px solid #bfbfbf;
+        border-radius: 0.1rem;
+        width: 100%;
+        text-align: center;
+        line-height: 0.36rem;
+        color: #bfbfbf;
+        margin:0.17rem 0;
+        box-sizing: border-box;
+        font-size: 0.2rem
+      }
+      .moFa .gh-main .gh-form input[type=submit] {
+        color: #fff;
+        background-color: #c99043;
+        border:1px solid #c99043;
+        cursor: pointer;
+      }
+      .gh-down{
+        padding: 0 0.25rem;
+        background-color: #fff;
+      }
+
+      .gh-down ul{
+        border-bottom: 2px solid #e4e4e4;
+        background-color: #fff
+      }
+      .gh-down ul::after{
+        content: '';
+        height: 0;
+        line-height: 0;
+        display: block;
+        visibility: hidden;
+        clear:both;
+      }
+      .gh-down ul li {
+        width: 33%;
+        height: 0.4rem;
+        float: left;
+        line-height: 0.4rem;
+        font-size: 0.2rem;
+        color: #000;
+        box-sizing: border-box;
+        text-align: center;
+      }
+      .gh-down ul li a{
+        font-size: 0.2rem;
+        color: #c99043;
+        margin-left: 0.15rem;
+      }
+      .gh-down h3 {
+        text-align: center;
+        color: #c99043;
+        font-size: 0.3rem;
+        height: 0.5rem;
+        line-height: 0.5rem;
+      }
+    </style>
+<script>(function() {var _53code = document.createElement("script");_53code.src = "https://tb.53kf.com/code/code/8c0fbca2180da2694fea4ffc3edde1a93/1";var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(_53code, s);})();</script>
+</head>
+
+
+
+<body>
+    <!--global-head start-->
+    <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?3e1a8a8ed0634672f7fa44fdcf90fbfa";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<div class="global-head">
+        <div class="head-top">
+            <div class="left">
+                <div class="logo">
+                    <h3>
+                        <a href="/">
+                            <img src="/img/logo.png" alt="">
+                        </a>
+                    </h3>
+                </div>
+
+                <form class="inputs" name="searchform" action="/search.html" method="get">
+                    
+                    <input type="text" name="q" value="" placeholder="">
+                    <button type="submit" name="submit"></button>
+                </form>
+            </div>
+            <div class="right">
+                <div class="right-icon"></div>
+                <div class="right-phone">
+                    <span>咨询热线：400-028-9938</span>
+                </div>
+                <div class="right-wechat" style="display: none;">
+                    <img src="/img/wechat.png" alt="微信" />
+                    <ul>
+                        <li>
+                            <img src="/img/qa1.png" alt="">
+                            微信公众号
+                        </li>
+                        <li>
+                            <img src="/img/qa2.png" alt="">
+                            小助手二维码
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="head-bottom">
+            <ul class="select">
+                <li><a href="/">首页</a></li>
+                <li><a href="/search.html?q=%E5%9B%BD%E9%99%85%E5%B0%8F%E5%AD%A6">国际小学</a></li>
+                <li><a href="/search.html?q=%E5%9B%BD%E9%99%85%E5%88%9D%E4%B8%AD">国际初中</a></li>
+                <li><a href="/search.html?q=%E5%9B%BD%E9%99%85%E9%AB%98%E4%B8%AD">国际高中</a></li>
+                <li><a href="https://tb.53kf.com/code/client/8c0fbca2180da2694fea4ffc3edde1a93/1">国际择校</a></li>
+                <li><a href="/site/zxgh/">择校干货</a></li>
+                <li><a href="https://tb.53kf.com/code/client/8c0fbca2180da2694fea4ffc3edde1a93/1">入学规划</a></li>
+            </ul>
+        </div>
+    </div>
+    <!--global-head end-->
+
+    <!--main start-->
+    <div class="main">
+        <div class="main-top">
+            <a href="/">首页</a>&nbsp;>&nbsp;<a href="/site/">网站主站</a>&nbsp;>&nbsp;<a href="/site/rmgzht/">热门关注话题</a>
+        </div>
+        <div class="main-list">
+            <div class="list-content-left">
+            <div class="gh">
+                <div class="gh-box">
+                    <div class="gh-main">
+                        <div class="gh-header">
+                            <p class="gh-header-p1">免费获取</p>
+                            <p class="gh-header-p2">成都国际学校择校白皮书</p>
+                        </div>
+                        <div class="gh-form">
+                            <form method="get" action="/yuyue.html">
+                            <input type="hidden" name="bid" value=1>
+                            <input type="hidden" name="ecmsfrom" value="javaScript:history.go(-1)">
+                            <input name="enews" type="hidden" value="AddFeedback">
+
+                                <input type="text" placeholder="您的称呼" name="name">
+                                <input type="text" placeholder="您的电话" name="title">
+                                <input type="text" placeholder="在读年级" name="grade">
+                                <input type="text" placeholder="所在城市" name="city">
+                                <input type="submit" value="立即获取" name="submit">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- 干货下载 -->
+                <!-- <div class="gh-down">
+                    <h3>择校干货资料下载</h3>
+                    <ul>
+                        <li><span>择校地图</span><a href="javascript:;">下载</a></li>
+                        <li><span>择校白皮书</span><a href="javascript:;">下载</a></li>
+                        <li><span>模拟试卷</span><a href="javascript:;">下载</a></li>
+                        <li><span>面试指导</span><a href="javascript:;">下载</a></li>
+                        <li><span>升学资料</span><a href="javascript:;">下载</a></li>
+                        <li><span>英语资料</span><a href="javascript:;">下载</a></li>
+                    </ul>
+                </div> -->
+            </div>
+
+                <div class="content">
+                    <h3 class="tit">热门关注话题</h3>
+                    <ul class="news-items">
+                          <li>
+    <img src="/d/file/37a56eeb34a0275a90281d6df6079e23.jpg" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht1/547.html">国际学校AP课程和美国高中课程是什么关系?</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-10-18</span>
+    <p class="smalltext">
+      　AP课程是指针对AP众多的考试科目进行的授课辅导，目前以Calculus AB(微积分AB)、Calculus BC(微积分BC)、Statistics(统计学)、Physics B(物理B)、Macroeconomics(宏观经济学)、 Microeconomics(微观经济)几门课程为主。AP是Advanced Plac
+    </p>
+<div class='rText'>　AP课程是指针对AP众多的考试科目进行的授课辅导，目前以Calculus AB(微积分AB)、Calculus BC(微积分BC)、Statistics(统计学)、Physics B(物理B)、Macroeconomics(宏观经济学)、 Microeconomics(微观经济)几门课程为主。AP是Advanced Plac</div>
+    <div class="leftImg">
+      <img src="/d/file/37a56eeb34a0275a90281d6df6079e23.jpg" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/d/file/746a7df52732e1a63050a8f04a161208.jpg" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht1/546.html">CB公布2021年AP考试安排，香港地区已开始报名</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-10-18</span>
+    <p class="smalltext">
+      　目前，CB已公布2021年AP考试安排，此外，2021年香港区的AP考试于9月21日开始报名。　　2021年AP考试安排　　美国大学理事会College Board公布的2021年AP考试安排如下：2021年5月3-7日和5月10-14日　　2021年香港地区考试报名时间　　AP考试每年
+    </p>
+<div class='rText'>　目前，CB已公布2021年AP考试安排，此外，2021年香港区的AP考试于9月21日开始报名。　　2021年AP考试安排　　美国大学理事会College Board公布的2021年AP考试安排如下：2021年5月3-7日和5月10-14日　　2021年香港地区考试报名时间　　AP考试每年</div>
+    <div class="leftImg">
+      <img src="/d/file/746a7df52732e1a63050a8f04a161208.jpg" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/img/new2.png" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht1/545.html">2020年IB课程大考回应要点</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-10-18</span>
+    <p class="smalltext">
+      2020年IB大考因疫情被取消，IBO改为区别于往年的评估方式给出成绩。然而在7月IB成绩出炉后，全球多所学校和众多学生的质疑IB成绩的公正性和合理性。　　一方面，今年学生的总体IB总分成绩较以往略高，另一方面，又有不少学生在网络上反映，出分情况和
+    </p>
+<div class='rText'>2020年IB大考因疫情被取消，IBO改为区别于往年的评估方式给出成绩。然而在7月IB成绩出炉后，全球多所学校和众多学生的质疑IB成绩的公正性和合理性。　　一方面，今年学生的总体IB总分成绩较以往略高，另一方面，又有不少学生在网络上反映，出分情况和</div>
+    <div class="leftImg">
+      <img src="/img/new2.png" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/d/file/910f5519bf42dd92ae5caa217f7d59b5.png" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht3/556.html">成都开设有AP课程的国际学校有哪些？</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-10-16</span>
+    <p class="smalltext">
+      现如今，出国留学成为了越来越多人的选择，很多家庭也愿意让孩子就读国际学校，学习国际课程，作为以后准备留学的一种升学路径。而在目前主流的三大国际课程（点击可了解三大国际课程详情）中，AP课程相信很多同学都不陌生，特别是对于想要去美国留学的同学来说。
+    </p>
+<div class='rText'>现如今，出国留学成为了越来越多人的选择，很多家庭也愿意让孩子就读国际学校，学习国际课程，作为以后准备留学的一种升学路径。而在目前主流的三大国际课程（点击可了解三大国际课程详情）中，AP课程相信很多同学都不陌生，特别是对于想要去美国留学的同学来说。</div>
+    <div class="leftImg">
+      <img src="/d/file/910f5519bf42dd92ae5caa217f7d59b5.png" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/d/file/f5910839c0061e0335ad39438a57fa91.png" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht3/557.html">2021年三大知名国际学校落户成都</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-10-12</span>
+    <p class="smalltext">
+      随着国际化的加深，国际学校也因此迎来了发展的黄金时代。在北上广深的国际教育蓬勃发展的同时，起步相对较早的四川由于当地民众的教育观念及开放程度，也在这条路上“狂奔”。<br />
+2018年和2019年整个四川省新增14多所国际学校，也让四川国际学校的增量一跃成为全国头把交椅，在这其中成都更成为“名牌”国际学校的必争之地。<br />
+2020-2021年成都又将迎来三所高品质国际学校。接下来我们将从多个角度为大家带来这几所学校的介绍
+    </p>
+<div class='rText'>随着国际化的加深，国际学校也因此迎来了发展的黄金时代。在北上广深的国际教育蓬勃发展的同时，起步相对较早的四川由于当地民众的教育观念及开放程度，也在这条路上“狂奔”。<br />
+2018年和2019年整个四川省新增14多所国际学校，也让四川国际学校的增量一跃成为全国头把交椅，在这其中成都更成为“名牌”国际学校的必争之地。<br />
+2020-2021年成都又将迎来三所高品质国际学校。接下来我们将从多个角度为大家带来这几所学校的介绍</div>
+    <div class="leftImg">
+      <img src="/d/file/f5910839c0061e0335ad39438a57fa91.png" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/d/file/4a6743dcf11caea1d1f116ab6503b8c5.png" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht3/558.html">成都开设有IB课程的国际学校有哪些？</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-10-11</span>
+    <p class="smalltext">
+      随着国际教育的兴起，很多家长对于国际教育的兴趣也越来越浓厚。成都的国际学校以及普通学校的国际部自然也都不在少数，因此供孩子和家长们的选择还是很多的。不过，不同国际学校开设有不同的国际课程，其招生对象和条件也各有不同，这一点也是各位孩子和家长在择校时需要注意的。<br />
+我们都知道目前比较主流的国际课程有IB、AP、A-Level课程(点击可查看课程详情），今天我们就先带大家来看一看成都开设有IB课程的国际学校或国际部及其招生收费等情况，帮助大家更清楚的了解学校，更好的帮助选择孩子选择合适的国际学校。
+    </p>
+<div class='rText'>随着国际教育的兴起，很多家长对于国际教育的兴趣也越来越浓厚。成都的国际学校以及普通学校的国际部自然也都不在少数，因此供孩子和家长们的选择还是很多的。不过，不同国际学校开设有不同的国际课程，其招生对象和条件也各有不同，这一点也是各位孩子和家长在择校时需要注意的。<br />
+我们都知道目前比较主流的国际课程有IB、AP、A-Level课程(点击可查看课程详情），今天我们就先带大家来看一看成都开设有IB课程的国际学校或国际部及其招生收费等情况，帮助大家更清楚的了解学校，更好的帮助选择孩子选择合适的国际学校。</div>
+    <div class="leftImg">
+      <img src="/d/file/4a6743dcf11caea1d1f116ab6503b8c5.png" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/d/file/617e1cd6159cd73a94444dc4a5f95a06.png" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht3/553.html">成都开设有A-level课程的国际学校有哪些？</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-09-27</span>
+    <p class="smalltext">
+      成都作为一座国际化程度相对较高的城市，国际教育也逐渐被越来越多的学生和家长所认可。我们知道想要学习国际课程，学生和家长们可以选择就读国际学校或是普通学校的国际部。而在国际课程的选择上，则有IB课程、AP课程、A-level课程三大主流国际课程（点击可查看详情）可供选择。<br />
+不同学校开设的国际课程会所有不同，所以了解各个学校开设有哪些国际课程也是学生和家长们在择校中很重要的一环。在之前的文章中，我们整理了开设有IB课程（点击可查看详情）和AP课程（点击可查看详情）的国际学校。那么今天，我们就一起来看看在成都
+    </p>
+<div class='rText'>成都作为一座国际化程度相对较高的城市，国际教育也逐渐被越来越多的学生和家长所认可。我们知道想要学习国际课程，学生和家长们可以选择就读国际学校或是普通学校的国际部。而在国际课程的选择上，则有IB课程、AP课程、A-level课程三大主流国际课程（点击可查看详情）可供选择。<br />
+不同学校开设的国际课程会所有不同，所以了解各个学校开设有哪些国际课程也是学生和家长们在择校中很重要的一环。在之前的文章中，我们整理了开设有IB课程（点击可查看详情）和AP课程（点击可查看详情）的国际学校。那么今天，我们就一起来看看在成都</div>
+    <div class="leftImg">
+      <img src="/d/file/617e1cd6159cd73a94444dc4a5f95a06.png" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/d/file/9a600074494d89467075f61e05cd993d.png" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht3/554.html">2021U.S. News美国大学百强榜单来袭</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-09-27</span>
+    <p class="smalltext">
+      秋天对于未来会选择出国留学的学子们是一个很重要的季节，选择心仪的大学往往是留学生涯中第一步，也是最重要的一步。排名作为最直观的判断学校实力的风向标，成为了学生们相对关心的一点。<br />
+U.S. News历经36年历史的院校排名系统可以为广大赴美学子提供一个相对权威的参考。就在美国时间9月13日，世界最权威排名机构之一 U.S. News & World Report 《美国新闻与世界报道》（以下简称U.S. News）官方最新发布了2021年美国大学排名（2021 Best  College  Ranking
+    </p>
+<div class='rText'>秋天对于未来会选择出国留学的学子们是一个很重要的季节，选择心仪的大学往往是留学生涯中第一步，也是最重要的一步。排名作为最直观的判断学校实力的风向标，成为了学生们相对关心的一点。<br />
+U.S. News历经36年历史的院校排名系统可以为广大赴美学子提供一个相对权威的参考。就在美国时间9月13日，世界最权威排名机构之一 U.S. News & World Report 《美国新闻与世界报道》（以下简称U.S. News）官方最新发布了2021年美国大学排名（2021 Best  College  Ranking</div>
+    <div class="leftImg">
+      <img src="/d/file/9a600074494d89467075f61e05cd993d.png" alt="">
+    </div>
+    
+  </li>  <li>
+    <img src="/d/file/f0343e66f6e70d7b6a9e42e726795690.png" class="oneImg">
+    <span class="zx-title"><a href="/site/rmgzht/ht3/555.html">三大国际课程怎么选好呢？AP、IB、A-Level详细课程对比分析来啦！</a></span><span class="gh-btn">下载</span>
+    <span class="date">2020-09-27</span>
+    <p class="smalltext">
+      现如今国际教育日趋成熟，选择让孩子到国际学校就读也成了很多家长的新选择。不过，国际学校的课程对于很多学生来说是一个全新的体系，因此在国际学校择校过程中，家长们常常会面临不知道怎么帮孩子选择国际课程的问题。<br />
+目前，比较主流的三大国际课程体系分别是AP、IB、A-Level课程，这三大国际课程体系的最终目的都是用以申请国外大学本科入读资格。不同的课程体系，难度不同，适用的情况也会稍有差别，所以国际课程的选择也是非常重要的一环。<br />
+今天，我们就来给大家对比分析一下这三大国际课程体系，希望能够帮助大家更全面的认
+    </p>
+<div class='rText'>现如今国际教育日趋成熟，选择让孩子到国际学校就读也成了很多家长的新选择。不过，国际学校的课程对于很多学生来说是一个全新的体系，因此在国际学校择校过程中，家长们常常会面临不知道怎么帮孩子选择国际课程的问题。<br />
+目前，比较主流的三大国际课程体系分别是AP、IB、A-Level课程，这三大国际课程体系的最终目的都是用以申请国外大学本科入读资格。不同的课程体系，难度不同，适用的情况也会稍有差别，所以国际课程的选择也是非常重要的一环。<br />
+今天，我们就来给大家对比分析一下这三大国际课程体系，希望能够帮助大家更全面的认</div>
+    <div class="leftImg">
+      <img src="/d/file/f0343e66f6e70d7b6a9e42e726795690.png" alt="">
+    </div>
+    
+  </li>
+                        
+                    </ul>
+                    <div class="pageBox"><a title="Total record">&nbsp;<b>29</b> </a>&nbsp;&nbsp;<a href="/site/rmgzht/index.html">首页</a>&nbsp;<a href="/site/rmgzht/index_2.html">上一页</a>&nbsp;<a href="/site/rmgzht/index.html">1</a>&nbsp;<a href="/site/rmgzht/index_2.html">2</a>&nbsp;<b>3</b></div>
+                    <style type="text/css">
+                    .pageBox {text-align: center; width:100%; margin:0 auto; padding-bottom: .5rem;}
+                    .pageBox a:first-child{display: none;}
+                    .pageBox a {border:1px solid #ddd; display:inline-block; margin-bottom:5px; color: #707070; height:34px; font:bold 14px/34px arial; padding:0 13px;}
+                    .pageBox a:hover,.pageBox a:active{background:#C98F42; border-color:#C98F42; color: #FFFFFF; text-decoration: none;}
+                    .pageBox .cur { background: #C98F42; border: 1px solid #C98F42; color: #fff; text-decoration: none;}
+                    .pageBox b{padding:10px 14px; background: #C98F42; color:#fff; margin-bottom:5px; font: bold 14px/34px arial;}
+                    </style>
+                </div>
+            </div>
+
+            <div class="list-content-right">
+                <ul class="nav-r">
+                    <li><a href="/site/rmgzht/ht1/">国际学校热门话题<span>&gt;</span></a></li><li><a href="/site/rmgzht/ht2/">国际学校择校指南<span>&gt;</span></a></li><li><a href="/site/rmgzht/ht3/">国际学校课程介绍<span>&gt;</span></a></li>                </ul>
+
+                <div class="right-follow">
+                    <div class="top-caption">家长关注</div>
+                    <div class="follow-ad"><img src="/img/listside1.jpg" alt=""></div>
+                </div>
+
+                <div class="right-tag">
+                    <div class="top-caption">热门标签</div>
+                    <div class="tags">
+                    <li style="list-style: none;"><a href="/search.html?q=A-level%E8%AF%BE%E7%A8%8B" target="_blank">A-level课程</a></li>
+                    </div>
+                </div>
+
+                <div class="right-zi">
+                    <div class="top-caption">国际学校相关资讯</div>
+                    <ul class="wrapper">
+                                                <li><a href="/site/xxdt/1981.html">三十载深耕教育路，启新程筑梦向未来，美中国际...</a></li>
+                                                <li><a href="/site/xxdt/1715.html">2021中国（成都）国际化人才发展与创新峰会暨“...</a></li>
+                                                <li><a href="/site/xxdt/1714.html">卡耐基梅隆大学+2，北卡罗来纳大学教堂山分校...</a></li>
+                                                <li><a href="/site/xxdt/1713.html">重磅发布｜7张图片带你看《成都七中国际部202...</a></li>
+                                                <li><a href="/site/xxdt/1703.html">锦城一中国际部：新的一年，让沟通更走心...</a></li>
+                                            </ul>
+                </div>
+            </div>
+        </div>
+        <!--广告-->
+    </div>
+    <!--main end-->
+
+    <!--footer start-->
+    <div class="footer">
+    <div class="btm">
+        <div class="left">
+            <dl>
+                <dt>国际学校</dt>
+                <dd><a href="/search.html?q=%E5%9B%BD%E9%99%85%E9%AB%98%E4%B8%AD">国际高中</a></dd>
+                <dd><a href="/search.html?q=%E5%9B%BD%E9%99%85%E5%88%9D%E4%B8%AD">国际初中</a></dd>
+                <dd><a href="/search.html?q=%E5%9B%BD%E9%99%85%E5%B0%8F%E5%AD%A6">国际小学</a></dd>
+            </dl>
+                       <dl>
+                <dt>择校干货</dt>
+                <dd><a href="/site/zxgh/">择校地图</a></dd>
+                <dd><a href="/site/zxgh/">择校白皮书</a></dd>
+                <dd><a href="/site/zxgh/">模拟试卷</a></dd>
+<dd><a href="/site/zxgh/">留学规划资料</a></dd>
+            </dl>
+            <dl>
+                <dt>关于我们</dt>
+                 <dd><a href="/site/gstc/">公司画册</a></dd>
+                <dd><a href="/site/xxdt/">学校动态</a></dd>
+                <dd><a href="/site/bmyy/">报名预约</a></dd>
+                 <dd><a href="https://tb.53kf.com/code/stat/8c0fbca2180da2694fea4ffc3edde1a93/1">商务合作</a></dd>
+            </dl>
+        </div>
+        <div class="right">
+            <p>报名咨询热线：<span>400-028-9938</span></p>
+            <p>投诉及问题反馈：<span>400-028-9938</span></p>
+            <ul class="qr">
+                <li>
+                    <img src="/img/qa1.png" alt="">
+                    微信公众号
+                </li>
+                <li>
+                    <img src="/img/qa2.png" alt="">
+                    小助手二维码
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="bt">
+        <a href="https://beian.miit.gov.cn/" target="_blank">Copyright © 成都智慧象教育科技有限公司版权所有 备案号：蜀ICP备2020030034号</a>
+    </div>
+</div>
+<div class="r-box">
+<div class="r-sq">
+    <a href="https://tb.53kf.com/code/stat/8c0fbca2180da2694fea4ffc3edde1a93/1" class="sq-item">
+    <div class="sq-icon"></div>
+            <p class="sq-p">在线咨询</p>
+    </a>
+    <a href="https://tb.53kf.com/code/stat/8c0fbca2180da2694fea4ffc3edde1a93/1" class="sq-item">
+            <div class="sq-icon"></div>
+            <p class="sq-p">资料下载</p>
+    </a>
+    <a href="/site/bmyy/" class="sq-item">
+            <div class="sq-icon"></div>
+            <p class="sq-p">预约访校</p>
+    </a>
+    <a href="javascript:;" class="sq-item">
+            <div class="sq-icon"></div>
+            <p class="sq-p">官方微信</p>
+    </a>
+</div>
+<img src="/img/qa1.png" alt="" class="sq-wx">
+</div>
+
+<style>
+.sq-wx{
+    width: 1.5rem;
+    height: 1.5rem;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    
+    display: none;
+
+}
+.r-box{
+  position: fixed;
+  width: 2.5rem;
+  height: 4rem;
+  right: 0;
+  top: 40%;
+  z-index:99999;
+  display: flex;
+}
+.r-sq{
+  width: 1rem;
+  height: 4rem;
+  position: absolute;
+  top:0;
+  right: 0;
+  z-index:99999;
+  overflow: hidden;
+}
+.r-sq .sq-item{
+  display: flex;
+  width: 2rem;
+  height: 1rem;
+  transform: translateX(-1rem);
+}
+
+.r-sq .sq-item .sq-icon{
+    width: 1rem;
+    height: 1rem;
+}
+.r-sq .sq-item .sq-p{
+    width: 1rem;
+    height: 1rem;
+    font-size: 0.24rem;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 0.16rem 0.16rem;
+    padding-top: 0.28rem;
+    color: #fff
+}
+.r-sq .sq-item:nth-child(1){
+  background:#0064a6;
+}
+.r-sq .sq-item:nth-child(2){
+background:#ad1644;
+}
+.r-sq .sq-item:nth-child(3){
+background:#de6328;
+}
+.r-sq .sq-item:nth-child(4){
+background:#009b90;
+}
+
+.r-sq .sq-item:nth-child(1) .sq-icon{
+  background:#0064a6 url('/img/kfrbm.png') no-repeat center 0.15rem;
+    background-size:0.6rem 0.6rem;
+}
+.r-sq .sq-item:nth-child(2) .sq-icon{
+  background:#ad1644 url('/img/zxbm.png') no-repeat center 0.15rem;
+    background-size:0.6rem 0.6rem;
+}
+.r-sq .sq-item:nth-child(3) .sq-icon{
+  background:#de6328 url('/img/yyfx.png') no-repeat center 0.15rem;
+    background-size:0.6rem 0.6rem;
+}
+.r-sq .sq-item:nth-child(4) .sq-icon{
+  background:#009b90 url('/img/sqzt.png') no-repeat center 0.15rem;
+    background-size:0.6rem 0.6rem;
+}
+
+</style>
+<script>
+    var lianji = $('.main .module .content .item .caption');
+    lianji.each(function(index,ele){
+        let isemp = $(this).children().eq(1).text();
+        if(!isemp){
+            $(this).parents('.item').remove();
+        }
+    })
+
+    // 删除简介br
+    let $jjBr = $('.main .school-detail .detail-txt p br');
+    $jjBr.remove();
+
+    $('.sq-item').eq(3).mouseover(function(){
+        $('.sq-wx').stop().fadeIn()
+    })
+    $('.sq-item').eq(3).mouseout(function(){
+        $('.sq-wx').stop().fadeOut()
+    })
+    $('.sq-item').mouseover(function(){
+        $(this).stop().css({"transform":"translateX(0rem)","transition":"transform 0.5s"})
+    })
+    $('.sq-item').mouseout(function(){
+        $(this).stop().css({"transform":"translateX(-1rem)","transition":"transform 0.5s"})
+    })
+</script>
+    <!--footer end-->
+    <div class="moFa">
+        <div class="motai">
+        </div>
+        <div class="gh-main">
+               <div class="gh-header">
+                   <p class="gh-header-p1">免费获取</p>
+                   <p class="gh-header-p2">成都国际学校择校白皮书</p>
+               </div>
+               <div class="gh-form">
+                                <form method="get" action="/yuyue.html">
+                                <input type="hidden" name="bid" value=1>
+                                <input type="hidden" name="ecmsfrom" value="javaScript:history.go(-1)">
+                                <input name="enews" type="hidden" value="AddFeedback">
+
+                                    <input type="text" placeholder="您的称呼" name="name">
+                                    <input type="text" placeholder="您的电话" name="title">
+                                    <input type="text" placeholder="在读年级" name="grade">
+                                    <input type="text" placeholder="所在城市" name="city">
+                                    <input type="submit" value="立即获取" name="submit">
+                                </form>
+                            </div>
+        </div>
+    </div>
+
+    <script src="/js/jquery-1.12.4.js"></script>
+    <script src="/js/rem.js"></script>
+    <script src="/js/swiper.js"></script>
+    <script src="/js/list.js"></script>
+    <script>
+        let winHref = window.location.href;
+        let $liImgs = $('.news-items li .oneImg');
+        if(winHref.includes('zxgh')){
+            $liImgs.remove();
+            $('.gh').show();
+            $('.gh-btn').css('display','inline-block');
+            $('.news-items li span a').click(function(e){
+                e.preventDefault();
+            });
+            $('.news-items li p').hide();
+            $('.news-items li .leftImg').show();
+            $('.news-items li .rText').show();
+
+        }
+
+        $('.gh-btn').click(function(){
+           let $zxtitle = $(this).parent().children(".zx-title").text()
+            $('.moFa').fadeIn(300)
+            $('.gh-header-p2').text('成都国际学校'+$zxtitle)
+        })
+        $('.motai').click(function(){
+            $('.moFa').fadeOut(300)
+        })
+    </script>
+
+</body>
+</html>
