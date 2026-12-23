@@ -1,0 +1,81 @@
+.w1170 {
+  width: 11.7rem;
+  margin: 0 auto;
+}
+.zx-banner {
+  width: 100%;
+  /*height: 5.43rem;*/
+}
+.zx-banner img {
+  width: 100%;
+  height: 100%;
+}
+.zx-list .zx-item .zx-item-top {
+  background-color: #f7f7f7;
+}
+.zx-list .zx-item .zx-item-top .zx-item-title {
+  text-align: center;
+  padding-top: 0.5rem;
+  padding-bottom: 0.2rem;
+}
+.zx-list .zx-item .zx-item-top .zx-item-title .zx-tit {
+  color: #005abb;
+  font-size: 0.36rem;
+  font-weight: 700;
+}
+.zx-list .zx-item .zx-item-top .zx-item-title .gh-btn {
+  color: #fff;
+  font-size: 0.22rem;
+  padding: 0.05rem 0.2rem;
+  background-color: #c99043;
+  border-radius: 0.1rem;
+  margin-top: 0.1rem;
+}
+.zx-list .zx-item .zx-item-top .zx-text {
+  color: #000;
+  font-size: 0.24rem;
+  text-align: center;
+  line-height: 0.5rem;
+}
+.zx-list .zx-item .zx-item-footer {
+  width: 100%;
+}
+.zx-list .zx-item .zx-item-footer .zx-icon {
+  margin-top: 0.6rem;
+  margin-bottom: 0.7rem;
+  display: flex;
+  justify-content: space-between;
+}
+.zx-list .zx-item .zx-item-footer .zx-icon .zx-icon-item {
+  width: 1.95rem;
+  height: 2.35rem;
+  border-radius: 0.1rem;
+  box-shadow: 0 0 5px #eee;
+}
+.zx-list .zx-item .zx-item-footer .zx-icon .zx-icon-item img {
+  width: 0.95rem;
+  height: 0.95rem;
+  display: block;
+  margin: 0.2rem auto;
+}
+.zx-list .zx-item .zx-item-footer .zx-icon .zx-icon-item .zx-icon-item-title {
+  font-size: 0.16rem;
+  text-align: center;
+  color: #000;
+  padding-top: 0.1rem;
+}
+.zx-list .zx-item .zx-item-footer .zx-icon .zx-icon-item .zx-icon-item-text {
+  font-size: 0.12rem;
+  color: #b1b0b8;
+  padding: 0 0.2rem;
+  text-align: center;
+  margin-top: 0.2rem;
+  line-height: 0.2rem;
+}
+.zx-list .zx-item .item-img {
+  width: 86%;
+  margin:0 auto;
+}
+.zx-list .zx-item .item-img img {
+  width: 100%;
+}
